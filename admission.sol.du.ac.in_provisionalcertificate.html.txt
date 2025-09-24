@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web Page</title>
+</head>
+<body>
+    <h1>Hello! This is my first web page</h1>
+    <p>Click below to open my document:</p>
+
+
+    <!-- Document link -->
+    <a href="myfile.pdf" target="_blank">Open My Document</a>
+</body>
+</html>
